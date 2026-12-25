@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_void">#FF060709</color>
+    <color name="obsidian_surface">#FF0F1218</color>
+    <color name="accent_cyan">#FF00E5FF</color>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "PhantomKeys",
+  "description": "Zero-trust offline Android custom keyboard with inline AES-256-GCM cipher, locked secret clipboard vault, 2D laptop trackpad, instant math/unit solver, English + Roman Urdu engine, and stealth controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

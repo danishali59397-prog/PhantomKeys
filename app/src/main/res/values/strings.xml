@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">PhantomKeys</string>
+    <string name="ime_service_name">PhantomKeys</string>
+    <string name="ime_subtype_en_ur">English + Roman Urdu</string>
+    <string name="desc_hero_banner">PhantomKeys obsidian and titanium mechanical keycap architecture</string>
+    <string name="desc_app_icon">PhantomKeys emblem</string>
+    <string name="zero_trust_offline_label">100% Offline • Zero Network Permissions</string>
+    <string name="vault_biometric_title">Unlock Phantom Vault</string>
+    <string name="vault_biometric_subtitle">Verify identity to access encrypted snippets</string>
+    <string name="vault_biometric_negative">Use PIN</string>
+    <string name="error_no_app_found">No launchable app found for secret combo.</string>
+</resources>
